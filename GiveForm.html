@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found - Give Item</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="output.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #0f172a;
+            background-image: radial-gradient(circle at 50% 0%, #064e3b, #0f172a);
+        }
+        #map {
+            height: 250px;
+            width: 100%;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-200 p-6 flex justify-center items-start pt-10">
+    <div class="max-w-2xl w-full bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl overflow-hidden shadow-2xl relative">
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-emerald-400 to-teal-500"></div>
+        
+        <div class="p-8 md:p-12">
+            <div class="flex items-center gap-4 mb-8">
+                <a href="home.html" class="p-2 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 transition-colors">
+                    <svg class="w-6 h-6 text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                </a>
+                <h1 class="text-3xl md:text-4xl font-bold text-white tracking-tight">Report Found Item</h1>
+            </div>
+
+            <div id="map" class="rounded-2xl border border-white/10 shadow-inner mb-8"></div>
+            
+            <form id="form" class="space-y-6">
+                <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                    <label class="block text-sm font-semibold text-emerald-400 mb-3 uppercase tracking-wider">Upload Image Here</label>
+                    <input type="file" id="image" class="block w-full text-sm text-slate-300 file:mr-4 file:py-3 file:px-6 file:rounded-xl file:border-0 file:text-sm file:font-semibold file:bg-emerald-500 file:text-white hover:file:bg-emerald-400 transition-colors cursor-pointer bg-slate-800/50 rounded-xl border border-white/5 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500">
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="block text-sm font-semibold text-slate-300">Student ID</label>
+                        <input type="number" id="stud-id" class="w-full px-5 py-4 rounded-xl border border-white/10 bg-slate-800/50 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-slate-500" placeholder="e.g. 123456">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-sm font-semibold text-slate-300">Product Type</label>
+                        <input type="text" id="product" class="w-full px-5 py-4 rounded-xl border border-white/10 bg-slate-800/50 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-slate-500" placeholder="e.g. Watch, Keys">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-sm font-semibold text-slate-300">Block</label>
+                        <input type="text" id="block" class="w-full px-5 py-4 rounded-xl border border-white/10 bg-slate-800/50 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-slate-500" placeholder="e.g. A Block">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-sm font-semibold text-slate-300">Location</label>
+                        <input type="text" id="location" class="w-full px-5 py-4 rounded-xl border border-white/10 bg-slate-800/50 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-slate-500" placeholder="Specific location">
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-sm font-semibold text-slate-300">Contact Number</label>
+                    <input type="text" id="contact" class="w-full px-5 py-4 rounded-xl border border-white/10 bg-slate-800/50 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-slate-500" placeholder="Your phone number">
+                </div>
+                
+                <button type="submit" class="w-full py-4 mt-4 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-white text-lg font-bold rounded-xl shadow-[0_0_20px_rgba(16,185,129,0.3)] hover:shadow-[0_0_30px_rgba(16,185,129,0.5)] transition-all duration-300 transform hover:-translate-y-1">
+                    Submit Report
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "lost-and-found",
+  "version": "1.0.0",
+  "main": "display.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "SreenadhCoder",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "dotenv": "^17.4.2",
+    "tailwindcss": "^4.3.1"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sreenadhcoder/FindOra.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sreenadhcoder/FindOra/issues"
+  },
+  "homepage": "https://github.com/sreenadhcoder/FindOra#readme",
+  "description": ""
+}
