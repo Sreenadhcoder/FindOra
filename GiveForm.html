@@ -32,7 +32,14 @@
                 <h1 class="text-3xl md:text-4xl font-bold text-white tracking-tight">Report Found Item</h1>
             </div>
 
-            <div id="map" class="rounded-2xl border border-white/10 shadow-inner mb-8"></div>
+            <div id="map" class="rounded-2xl border border-white/10 shadow-inner mb-3"></div>
+            <div id="coords-display" class="mb-8 px-5 py-3 rounded-xl bg-white/5 border border-white/10 flex flex-wrap items-center justify-between gap-3 text-sm">
+                <span id="location-status" class="text-slate-400">Click on the map to pin the found item location</span>
+                <div class="flex items-center gap-4 font-mono text-emerald-400">
+                    <span>Lat: <strong id="lat-value" class="text-white">--</strong></span>
+                    <span>Lng: <strong id="lng-value" class="text-white">--</strong></span>
+                </div>
+            </div>
             
             <form id="form" class="space-y-6">
                 <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
