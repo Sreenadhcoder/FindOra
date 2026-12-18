@@ -9,3 +9,5 @@ The platform addresses the limitations of traditional lost-and-found methods, wh
 Key features include interactive map-based reporting, image uploads, detailed item records, location visualization, responsive design, secure cloud storage, and real-time database integration. The application uses Supabase to manage item information and media files while ensuring efficient data retrieval and scalability.
 
 FindOra's mission is to strengthen community collaboration by creating a reliable digital platform where people can quickly report, discover, and recover lost belongings. Through the combination of geospatial technology, modern web development practices, and community engagement, the platform improves the chances of successful item recovery while providing an intuitive and accessible user experience across devices.
+
+The searching location doent work now so wait untill that works 

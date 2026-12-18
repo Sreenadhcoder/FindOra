@@ -1,8 +1,12 @@
 
 const DEFAULT_COORDS = [10.046611359533482, 76.29581466166628];
 const map = L.map("map").setView(DEFAULT_COORDS, 15);
-const supabaseUrl = "https://wtqvkviitbxmxokaiubh.supabase.co";
-const supabaseKey = "sb_publishable_z49A49yyGCGzKmZWq39Tqg_PWrKBjec";
+const { url: supabaseUrl, key: supabaseKey } = window.SUPABASE_CONFIG || {};
+if (!supabaseUrl || !supabaseKey) {
+  throw new Error(
+    "Missing Supabase configuration. Copy config.example.js to config.js and add your credentials."
+  );
+}
 const db = window.supabase.createClient(supabaseUrl, supabaseKey);
 
 let Lat = null;

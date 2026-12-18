@@ -1,0 +1,9 @@
+# Secrets and local environment config
+.env
+.env.*
+!.env.example
+config.js
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

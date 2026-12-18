@@ -1,5 +1,9 @@
-const supabaseUrl = "https://wtqvkviitbxmxokaiubh.supabase.co";
-const supabaseKey = "sb_publishable_z49A49yyGCGzKmZWq39Tqg_PWrKBjec";
+const { url: supabaseUrl, key: supabaseKey } = window.SUPABASE_CONFIG || {};
+if (!supabaseUrl || !supabaseKey) {
+  throw new Error(
+    "Missing Supabase configuration. Copy config.example.js to config.js and add your credentials."
+  );
+}
 const db = window.supabase.createClient(supabaseUrl, supabaseKey);
 async function loadLostItems() {
   const { data, error } = await db.from("lost_items").select("*");
